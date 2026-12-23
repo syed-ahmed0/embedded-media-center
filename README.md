@@ -2,6 +2,10 @@
 
 **Real-time multimedia firmware for an ARM Cortex-M3 microcontroller**
 
+**[View the hardware demonstration ↓](#hardware-demonstration)** · [Open the original board photograph](docs/photos/hardware.webp) · [View source code](src/media_center_v17.c)
+
+No installation is needed to view the demonstration photographs. This is a physical hardware project, not a browser simulator.
+
 An embedded systems engineering project originally developed and demonstrated on the Keil MCB1700 board (NXP LPC1768) in Fall 2026. The system combines an interactive LCD menu, image gallery, USB audio playback, two lightweight arcade-style games, and a first-person maze renderer in a single firmware application.
 
 `C` · `CMSIS-RTOS / Keil RTX4` · `ARM Cortex-M3` · `USB Audio` · `GPIO` · `ADC/DAC`
