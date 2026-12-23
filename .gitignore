@@ -1,0 +1,23 @@
+# Keil/uVision outputs and personal IDE state
+Objects/
+Listings/
+*.o
+*.obj
+*.d
+*.crf
+*.axf
+*.map
+*.lst
+*.lnp
+*.iex
+*.dep
+*.uvoptx
+*.uvguix.*
+*.build_log.htm
+*.hex
+*.bin
+# Local SDK/support project and generated gallery C sources
+local-keil/
+generated/
+__pycache__/
+*.pyc
