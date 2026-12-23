@@ -6,6 +6,25 @@ An embedded systems engineering project originally developed and demonstrated on
 
 `C` · `CMSIS-RTOS / Keil RTX4` · `ARM Cortex-M3` · `USB Audio` · `GPIO` · `ADC/DAC`
 
+## Hardware demonstration
+
+<p align="center">
+  <img src="docs/photos/hardware.webp" width="500" alt="Keil MCB1700 development board running the first-person maze, with the LCD, input controls, and USB cabling visible">
+</p>
+<p align="center"><em>Actual MCB1700 hardware running the maze renderer during the project demonstration.</em></p>
+
+| Main menu | Photo gallery |
+| :---: | :---: |
+| <img src="docs/photos/menu.webp" width="320" alt="Main menu running on the embedded LCD"> | <img src="docs/photos/gallery-rock.webp" width="320" alt="Volcanic rock photo displayed in the LCD gallery"> |
+| **USB Audio Player** | **Grid game (Snake)** |
+| <img src="docs/photos/audio.webp" width="320" alt="USB audio player ready-for-playback screen showing volume controls"> | <img src="docs/photos/snake.webp" width="320" alt="Snake gameplay on the LCD showing body, food and score"> |
+| **Paddle game** | **First-person maze** |
+| <img src="docs/photos/paddle-game.webp" width="320" alt="Player-versus-CPU paddle game with ball and scoreboard"> | <img src="docs/photos/maze.webp" width="320" alt="Integer raycasting maze scene rendered on the LCD"> |
+
+Additional gallery views: [Waterfall Valley](docs/photos/gallery-valley.webp) · [Waterfall Mist](docs/photos/gallery-mist.webp).
+
+The photographs are original demonstration images, showing the physical board and its LCD; they are not simulated screenshots. The audio photograph documents the on-device playback interface, not an independent measurement of audio fidelity.
+
 ## Features
 
 | Module | Implementation |
